@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>EduNova — Zamonaviy Onlayn Ta'lim Platformasi</title>
+</head>
+<body>
+
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <input type="checkbox" id="enroll-modal-toggle" class="hidden-input">
+  <input type="checkbox" id="nav-toggle" class="hidden-input">
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="logo-text">Edu<span>Nova</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#courses" class="nav-link">Kurslar</a>
+        <a href="#lessons" class="nav-link">Darslar</a>
+        <a href="#instructors" class="nav-link">Ustozlar</a>
+        <a href="#progress" class="nav-link">Progressim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="streak-pill" title="Kunlik uzluksiz o'qish">
+          <span class="fire-pulse">🔥</span>
+          <span>14 kun</span>
+        </div>
+        <label for="enroll-modal-toggle" class="btn btn-primary btn-sm shimmer-btn">
+          Kursga yozilish
+        </label>
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="Jasurbek B." class="user-avatar-img" title="Jasurbek B. (Talaba)">
+
+        <label for="nav-toggle" class="hamburger" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="mobile-menu">
+      <a href="#courses">Kurslar</a>
+      <a href="#lessons">Darslar</a>
+      <a href="#instructors">Ustozlar</a>
+      <a href="#progress">Mening Progressim</a>
+      <label for="enroll-modal-toggle" class="btn btn-primary">Kursga yozilish</label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill animate-fade-up">
+            <span class="dot-live"></span>
+            2026-yilgi yangilangan o'quv dasturlari
+          </div>
+          <h1 class="hero-title animate-fade-up delay-1">
+            Kelajak kasblarini <span class="gradient-text">interaktiv</span> tarzda o'rganing
+          </h1>
+          <p class="hero-subtitle animate-fade-up delay-2">
+            Amaliy loyihalar, kuchli mentorlar ko'magi va shaxsiy rivojlanish tahlili bir joyda. Bilimingizni real natijalarga aylantiring.
+          </p>
+
+          <div class="hero-students-row animate-fade-up delay-2">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="Jasurbek">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop&q=80" alt="Sevara">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop&q=80" alt="Dostonbek">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80" alt="Mohira">
+            </div>
+            <p class="students-row-text"><strong>18,400+ o'quvchi</strong> hozirda ta'lim olmoqda</p>
+          </div>
+
+          <div class="hero-buttons animate-fade-up delay-3">
+            <a href="#courses" class="btn btn-primary btn-lg shimmer-btn">
+              Kurslarni ko'rish
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#lessons" class="btn btn-glass btn-lg">
+              <span class="play-mini">▶</span> Demo dars
+            </a>
+          </div>
+
+          <div class="hero-stats animate-fade-up delay-4">
+            <div class="stat-item">
+              <strong>45+</strong>
+              <span>Amaliy kurslar</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>18,400+</strong>
+              <span>Faol talabalar</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>4.9 ★</strong>
+              <span>O'rtacha baho</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-fade-up delay-2">
+          <div class="floating-card main-preview">
+            <div class="preview-header">
+              <div>
+                <span class="muted-label">Joriy kurs</span>
+                <h3>Full-Stack Web Pro</h3>
+              </div>
+              <span class="status-badge">Faol</span>
+            </div>
+
+            <div class="ring-progress-wrap">
+              <svg class="progress-ring" viewBox="0 0 120 120">
+                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="ring-fill" cx="60" cy="60" r="52" style="--percent: 78;"/>
+              </svg>
+              <div class="ring-center">
+                <strong>78%</strong>
+                <span>Tugallandi</span>
+              </div>
+            </div>
+
+            <div class="preview-tasks">
+              <div class="mini-task done">
+                <span class="check-icon">✓</span>
+                <span>CSS Grid & Animatsiyalar</span>
+                <small>100%</small>
+              </div>
+              <div class="mini-task active">
+                <span class="play-icon">▶</span>
+                <span>Responsive Arxitektura</span>
+                <small>Jarayonda</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-top">
+            <span class="badge-emoji">🏆</span>
+            <div>
+              <strong>Top 5% Talaba</strong>
+              <small>Shu haftada +420 XP</small>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <span class="badge-emoji">⚡</span>
+            <div>
+              <strong>32/40 Dars</strong>
+              <small>Sertifikatga oz qoldi</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">O'QUV DASTURLARI</span>
+            <h2 class="section-title">Mashhur <span class="gradient-text">Kurslar</span></h2>
+          </div>
+          <p class="section-desc">Yo'nalishni tanlang va darajangizga mos kursni boshlang</p>
+        </div>
+
+        <input type="radio" name="course-filter" id="filter-all" class="hidden-input" checked>
+        <input type="radio" name="course-filter" id="filter-dev" class="hidden-input">
+        <input type="radio" name="course-filter" id="filter-design" class="hidden-input">
+        <input type="radio" name="course-filter" id="filter-ai" class="hidden-input">
+
+        <div class="filter-bar">
+          <label for="filter-all" class="filter-pill">Barchasi (6)</label>
+          <label for="filter-dev" class="filter-pill">Dasturlash</label>
+          <label for="filter-design" class="filter-pill">UI/UX Dizayn</label>
+          <label for="filter-ai" class="filter-pill">Sun'iy Intellekt</label>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card" data-category="dev">
+            <div class="course-banner banner-dev">
+              <span class="course-cat">Dasturlash</span>
+              <span class="course-level">Pro Daraja</span>
+              <div class="banner-art">&lt;/&gt;</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 42 ta dars</span>
+                <span>⏱ 28 soat</span>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <h3 class="course-title">Zamonaviy Frontend & CSS Arxitektura</h3>
+              <p class="course-text">HTML5, CSS3, Grid, Flexbox va murakkab animatsiyalarni noldan mukammal o'rganing.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Progressingiz</span>
+                  <strong>78%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar shimmer-bar" style="--w: 78%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop&q=80" alt="Sardorbek A." class="avatar-sm-img">
+                  <span>Sardorbek A.</span>
+                </div>
+                <a href="#lessons" class="btn-link">Davom etish →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="design">
+            <div class="course-banner banner-design">
+              <span class="course-cat">UI/UX Dizayn</span>
+              <span class="course-level">Boshlang'ich</span>
+              <div class="banner-art">◈</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 36 ta dars</span>
+                <span>⏱ 22 soat</span>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <h3 class="course-title">Figma Pro: Dizayn Tizimlari va Prototiplash</h3>
+              <p class="course-text">Foydalanuvchi interfeyslarini yaratish, ranglar psixologiyasi va mikro-animatsiyalar.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Progressingiz</span>
+                  <strong>45%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar shimmer-bar" style="--w: 45%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&h=200&fit=crop&q=80" alt="Madina K." class="avatar-sm-img">
+                  <span>Madina K.</span>
+                </div>
+                <a href="#lessons" class="btn-link">Davom etish →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="ai">
+            <div class="course-banner banner-ai">
+              <span class="course-cat">Sun'iy Intellekt</span>
+              <span class="course-level">O'rta Daraja</span>
+              <div class="banner-art">✦</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 50 ta dars</span>
+                <span>⏱ 35 soat</span>
+                <span class="rating">★ 5.0</span>
+              </div>
+              <h3 class="course-title">Python va Machine Learning Asoslari</h3>
+              <p class="course-text">Neyron tarmoqlar, ma'lumotlar tahlili va o'z AI yordamchingizni yaratish kursi.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Progressingiz</span>
+                  <strong>100%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-success" style="--w: 100%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=200&h=200&fit=crop&q=80" alt="Azizbek T." class="avatar-sm-img">
+                  <span>Azizbek T.</span>
+                </div>
+                <a href="#progress" class="btn-link">Sertifikat ✓</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="dev">
+            <div class="course-banner banner-backend">
+              <span class="course-cat">Dasturlash</span>
+              <span class="course-level">Pro Daraja</span>
+              <div class="banner-art">{ }</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 48 ta dars</span>
+                <span>⏱ 32 soat</span>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <h3 class="course-title">Backend Muhandislik & API Arxitekturasi</h3>
+              <p class="course-text">Tezkor serverlar, ma'lumotlar bazasi optimizatsiyasi va xavfsiz tizimlar qurish.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Progressingiz</span>
+                  <strong>15%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar shimmer-bar" style="--w: 15%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&fit=crop&q=80" alt="Nilufar R." class="avatar-sm-img">
+                  <span>Nilufar R.</span>
+                </div>
+                <a href="#lessons" class="btn-link">Davom etish →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="design">
+            <div class="course-banner banner-motion">
+              <span class="course-cat">UI/UX Dizayn</span>
+              <span class="course-level">O'rta Daraja</span>
+              <div class="banner-art">◐</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 28 ta dars</span>
+                <span>⏱ 18 soat</span>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <h3 class="course-title">3D Web Dizayn va Interaktiv Grafikalar</h3>
+              <p class="course-text">Veb-saytlar uchun chuqurlik, soya va dinamik vizual effektlar yaratish sirlari.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Boshlanmagan</span>
+                  <strong>0%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar" style="--w: 0%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&h=200&fit=crop&q=80" alt="Madina K." class="avatar-sm-img">
+                  <span>Madina K.</span>
+                </div>
+                <label for="enroll-modal-toggle" class="btn-link cursor-pointer">Boshlash →</label>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="ai">
+            <div class="course-banner banner-prompt">
+              <span class="course-cat">Sun'iy Intellekt</span>
+              <span class="course-level">Boshlang'ich</span>
+              <div class="banner-art">⚡</div>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span>📚 24 ta dars</span>
+                <span>⏱ 14 soat</span>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <h3 class="course-title">Prompt Engineering & AI Avtomatizatsiya</h3>
+              <p class="course-text">Ish jarayonlarini AI yordamida 10 barobar tezlashtirish va samarali promptlar yozish.</p>
+
+              <div class="course-progress-box">
+                <div class="progress-label">
+                  <span>Progressingiz</span>
+                  <strong>60%</strong>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar shimmer-bar" style="--w: 60%;"></div>
+                </div>
+              </div>
+
+              <div class="course-footer">
+                <div class="mentor-mini">
+                  <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=200&h=200&fit=crop&q=80" alt="Azizbek T." class="avatar-sm-img">
+                  <span>Azizbek T.</span>
+                </div>
+                <a href="#lessons" class="btn-link">Davom etish →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lessons" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">INTERAKTIV DARSLIK</span>
+            <h2 class="section-title">Darslar va <span class="gradient-text">O'quv Dasturi</span></h2>
+          </div>
+          <p class="section-desc">Har bir dars amaliy kod, konspekt va uyga vazifa bilan boyitilgan</p>
+        </div>
+
+        <div class="lessons-workspace">
+          <div class="lesson-player-card">
+            <div class="video-stage">
+              <div class="video-glow"></div>
+              <div class="video-top-bar">
+                <span class="live-chip"><span class="pulse-dot"></span> 3-Modul • 14-Dars</span>
+                <span class="video-quality">HD 1080p</span>
+              </div>
+
+              <div class="video-center-play">
+                <div class="play-ring-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </div>
+                <p>CSS Keyframes & 3D Transformlar</p>
+              </div>
+
+              <div class="video-controls">
+                <div class="equalizer" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="timeline-track">
+                  <div class="timeline-fill"></div>
+                </div>
+                <span class="time-code">12:40 / 18:25</span>
+              </div>
+            </div>
+
+            <div class="lesson-tabs-container">
+              <input type="radio" name="lesson-tab" id="tab-about" class="hidden-input" checked>
+              <input type="radio" name="lesson-tab" id="tab-files" class="hidden-input">
+              <input type="radio" name="lesson-tab" id="tab-homework" class="hidden-input">
+
+              <div class="tabs-header">
+                <label for="tab-about" class="tab-btn">Dars mazmuni</label>
+                <label for="tab-files" class="tab-btn">Resurslar (3)</label>
+                <label for="tab-homework" class="tab-btn">Uyga vazifa</label>
+              </div>
+
+              <div class="tabs-content">
+                <div class="tab-panel panel-about">
+                  <h4>Ushbu darsda nimalarni o'rganasiz?</h4>
+                  <p>Murakkab @keyframes animatsiyalarni yaratish, GPU tezlashtirish (transform & opacity) orqali 60 FPS silliq harakatlarga erishish va kubik-bezier funksiyalaridan foydalanishni ko'rib chiqamiz.</p>
+                  <div class="tags-row">
+                    <span>#keyframes</span>
+                    <span>#cubic-bezier</span>
+                    <span>#3d-perspective</span>
+                  </div>
+                </div>
+
+                <div class="tab-panel panel-files">
+                  <div class="resource-item">
+                    <span>📄 Dars taqdimoti (PDF)</span>
+                    <span class="file-size">2.4 MB</span>
+                  </div>
+                  <div class="resource-item">
+                    <span>💻 Boshlang'ich kodlar (ZIP)</span>
+                    <span class="file-size">840 KB</span>
+                  </div>
+                  <div class="resource-item">
+                    <span>🎨 Animatsiya Cheat-Sheet</span>
+                    <span class="file-size">1.1 MB</span>
+                  </div>
+                </div>
+
+                <div class="tab-panel panel-homework">
+                  <div class="homework-box">
+                    <span class="hw-badge">Amaliy topshiriq</span>
+                    <p>HTML va CSS yordamida hover bo'lganda 3D aylanuvchi mahsulot kartasini yarating. Kodni GitHub yoki CodePen orqali yuklang.</p>
+                    <small>Muddat: Yakshanba, 23:59 gacha</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="curriculum-list">
+            <div class="curriculum-header">
+              <h3>Kurs dasturi</h3>
+              <span>4 Modul • 42 Dars</span>
+            </div>
+
+            <details class="module-accordion" open>
+              <summary class="module-summary">
+                <div class="module-info">
+                  <span class="module-num">01</span>
+                  <div>
+                    <strong>HTML5 Semantika va Struktura</strong>
+                    <small>8 ta dars • 100% tugallangan</small>
+                  </div>
+                </div>
+                <span class="chevron">⌄</span>
+              </summary>
+              <div class="module-lessons">
+                <div class="lesson-row completed">
+                  <span class="l-status">✓</span>
+                  <span class="l-name">1. Kirish va Muhitni sozlash</span>
+                  <span class="l-time">10:15</span>
+                </div>
+                <div class="lesson-row completed">
+                  <span class="l-status">✓</span>
+                  <span class="l-name">2. Semantik teglar va SEO asoslari</span>
+                  <span class="l-time">16:40</span>
+                </div>
+                <div class="lesson-row completed">
+                  <span class="l-status">✓</span>
+                  <span class="l-name">3. Formalar va Validatsiya</span>
+                  <span class="l-time">21:05</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="module-accordion" open>
+              <summary class="module-summary">
+                <div class="module-info">
+                  <span class="module-num">02</span>
+                  <div>
+                    <strong>CSS Grid, Flexbox & Animatsiyalar</strong>
+                    <small>12 ta dars • Jarayonda</small>
+                  </div>
+                </div>
+                <span class="chevron">⌄</span>
+              </summary>
+              <div class="module-lessons">
+                <div class="lesson-row completed">
+                  <span class="l-status">✓</span>
+                  <span class="l-name">13. Flexbox bilan murakkab maketlar</span>
+                  <span class="l-time">24:10</span>
+                </div>
+                <div class="lesson-row current">
+                  <span class="l-status">▶</span>
+                  <span class="l-name">14. CSS Keyframes & 3D Transformlar</span>
+                  <span class="l-time">18:25</span>
+                </div>
+                <div class="lesson-row locked">
+                  <span class="l-status">🔒</span>
+                  <span class="l-name">15. CSS O'zgaruvchilar va Mavzular</span>
+                  <span class="l-time">20:00</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="module-accordion">
+              <summary class="module-summary">
+                <div class="module-info">
+                  <span class="module-num">03</span>
+                  <div>
+                    <strong>Responsive Dizayn va Optimizatsiya</strong>
+                    <small>10 ta dars • 4 soat</small>
+                  </div>
+                </div>
+                <span class="chevron">⌄</span>
+              </summary>
+              <div class="module-lessons">
+                <div class="lesson-row locked">
+                  <span class="l-status">🔒</span>
+                  <span class="l-name">21. Media Queries & Container Queries</span>
+                  <span class="l-time">19:30</span>
+                </div>
+                <div class="lesson-row locked">
+                  <span class="l-status">🔒</span>
+                  <span class="l-name">22. Fluid Typography (clamp)</span>
+                  <span class="l-time">14:50</span>
+                </div>
+              </div>
+            </details>
+
+            <details class="module-accordion">
+              <summary class="module-summary">
+                <div class="module-info">
+                  <span class="module-num">04</span>
+                  <div>
+                    <strong>Yakuniy Real Loyiha & Portfolio</strong>
+                    <small>12 ta dars • Sertifikat imtihoni</small>
+                  </div>
+                </div>
+                <span class="chevron">⌄</span>
+              </summary>
+              <div class="module-lessons">
+                <div class="lesson-row locked">
+                  <span class="l-status">🔒</span>
+                  <span class="l-name">35. SaaS Landing Page yaratish</span>
+                  <span class="l-time">45:00</span>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="instructors" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">USTOZLAR JAMOASI</span>
+            <h2 class="section-title">Tajribali <span class="gradient-text">Mentorlar</span></h2>
+          </div>
+          <p class="section-desc">Xalqaro IT kompaniyalarda faoliyat yurituvchi yetakchi mutaxassislardan ta'lim oling</p>
+        </div>
+
+        <div class="instructors-grid">
+          <div class="instructor-card">
+            <div class="instructor-top">
+              <div class="mentor-avatar">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&q=80" alt="Sardorbek Alimov" class="mentor-photo">
+                <div class="avatar-ring"></div>
+              </div>
+              <span class="mentor-badge">Senior Architect</span>
+            </div>
+            <h3>Sardorbek Alimov</h3>
+            <p class="mentor-role">Frontend & UI Engineering Lead</p>
+            <p class="mentor-bio">8 yillik tajriba. 40 dan ortiq yirik veb-platformalar va dizayn tizimlari muallifi.</p>
+            <div class="mentor-stats">
+              <div><strong>6,200+</strong><span>Talaba</span></div>
+              <div><strong>12</strong><span>Kurs</span></div>
+              <div><strong>4.9 ★</strong><span>Baho</span></div>
+            </div>
+            <div class="mentor-socials">
+              <a href="#instructors">GitHub</a>
+              <a href="#instructors">LinkedIn</a>
+              <a href="#instructors">Telegram</a>
+            </div>
+          </div>
+
+          <div class="instructor-card">
+            <div class="instructor-top">
+              <div class="mentor-avatar">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop&q=80" alt="Madina Karimova" class="mentor-photo">
+                <div class="avatar-ring"></div>
+              </div>
+              <span class="mentor-badge">Lead Designer</span>
+            </div>
+            <h3>Madina Karimova</h3>
+            <p class="mentor-role">Product & Motion Designer</p>
+            <p class="mentor-bio">Fintech va EdTech startaplar uchun qulay interfeyslar va brend dizaynlar yaratuvchisi.</p>
+            <div class="mentor-stats">
+              <div><strong>4,850+</strong><span>Talaba</span></div>
+              <div><strong>8</strong><span>Kurs</span></div>
+              <div><strong>4.9 ★</strong><span>Baho</span></div>
+            </div>
+            <div class="mentor-socials">
+              <a href="#instructors">Dribbble</a>
+              <a href="#instructors">Behance</a>
+              <a href="#instructors">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="instructor-card">
+            <div class="instructor-top">
+              <div class="mentor-avatar">
+                <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&h=400&fit=crop&q=80" alt="Azizbek Tursunov" class="mentor-photo">
+                <div class="avatar-ring"></div>
+              </div>
+              <span class="mentor-badge">AI Engineer</span>
+            </div>
+            <h3>Azizbek Tursunov</h3>
+            <p class="mentor-role">Machine Learning & Python</p>
+            <p class="mentor-bio">Sun'iy intellekt modellari, NLP va ma'lumotlar muhandisligi bo'yicha mutaxassis.</p>
+            <div class="mentor-stats">
+              <div><strong>5,100+</strong><span>Talaba</span></div>
+              <div><strong>10</strong><span>Kurs</span></div>
+              <div><strong>5.0 ★</strong><span>Baho</span></div>
+            </div>
+            <div class="mentor-socials">
+              <a href="#instructors">GitHub</a>
+              <a href="#instructors">Kaggle</a>
+              <a href="#instructors">X / Twitter</a>
+            </div>
+          </div>
+
+          <div class="instructor-card">
+            <div class="instructor-top">
+              <div class="mentor-avatar">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&q=80" alt="Nilufar Rakhimova" class="mentor-photo">
+                <div class="avatar-ring"></div>
+              </div>
+              <span class="mentor-badge">Tech Lead</span>
+            </div>
+            <h3>Nilufar Rakhimova</h3>
+            <p class="mentor-role">Backend & Cloud Systems</p>
+            <p class="mentor-bio">Yuqori yuklamali server arxitekturasi va mikroservislar bo'yicha yetakchi mentor.</p>
+            <div class="mentor-stats">
+              <div><strong>3,400+</strong><span>Talaba</span></div>
+              <div><strong>7</strong><span>Kurs</span></div>
+              <div><strong>4.8 ★</strong><span>Baho</span></div>
+            </div>
+            <div class="mentor-socials">
+              <a href="#instructors">GitHub</a>
+              <a href="#instructors">LinkedIn</a>
+              <a href="#instructors">Medium</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="progress" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">TALABA KABINETI</span>
+            <h2 class="section-title">Sizning <span class="gradient-text">O'sish Natijalaringiz</span></h2>
+          </div>
+          <p class="section-desc">Haftalik faollik, ko'nikmalar darajasi va qo'lga kiritilgan sertifikatlar</p>
+        </div>
+
+        <div class="dashboard-bento">
+          <div class="bento-card kpi-card">
+            <h3>Umumiy o'zlashtirish</h3>
+            <div class="kpi-rings-row">
+              <div class="kpi-item">
+                <svg class="mini-ring" viewBox="0 0 100 100">
+                  <circle class="r-bg" cx="50" cy="50" r="42"/>
+                  <circle class="r-val c-cyan" cx="50" cy="50" r="42" style="--p: 84;"/>
+                </svg>
+                <div class="kpi-num">84%</div>
+                <span>O'rtacha ball</span>
+              </div>
+
+              <div class="kpi-item">
+                <svg class="mini-ring" viewBox="0 0 100 100">
+                  <circle class="r-bg" cx="50" cy="50" r="42"/>
+                  <circle class="r-val c-purple" cx="50" cy="50" r="42" style="--p: 92;"/>
+                </svg>
+                <div class="kpi-num">92%</div>
+                <span>Vazifalar</span>
+              </div>
+
+              <div class="kpi-item">
+                <svg class="mini-ring" viewBox="0 0 100 100">
+                  <circle class="r-bg" cx="50" cy="50" r="42"/>
+                  <circle class="r-val c-green" cx="50" cy="50" r="42" style="--p: 68;"/>
+                </svg>
+                <div class="kpi-num">68%</div>
+                <span>Yillik maqsad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card chart-card">
+            <div class="card-head-flex">
+              <h3>Haftalik o'qish soatlari</h3>
+              <span class="trend-up">↑ +18% o'tgan haftadan</span>
+            </div>
+            <div class="css-bar-chart">
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 55%;" data-val="2.2s"></div></div>
+                <span>Du</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 80%;" data-val="3.4s"></div></div>
+                <span>Se</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 45%;" data-val="1.8s"></div></div>
+                <span>Ch</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 95%;" data-val="4.1s"></div></div>
+                <span>Pa</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 70%;" data-val="2.9s"></div></div>
+                <span>Ju</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill active-day" style="--h: 100%;" data-val="4.5s"></div></div>
+                <span>Sh</span>
+              </div>
+              <div class="bar-col">
+                <div class="bar-wrap"><div class="bar-fill" style="--h: 60%;" data-val="2.5s"></div></div>
+                <span>Ya</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card skills-card">
+            <h3>Egallanayotgan ko'nikmalar</h3>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-head"><span>HTML5 & Semantika</span><strong>95%</strong></div>
+                <div class="skill-track"><div class="skill-fill s1" style="--sw: 95%;"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-head"><span>CSS3 & Animatsiyalar</span><strong>88%</strong></div>
+                <div class="skill-track"><div class="skill-fill s2" style="--sw: 88%;"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-head"><span>UI/UX Prototiplash</span><strong>72%</strong></div>
+                <div class="skill-track"><div class="skill-fill s3" style="--sw: 72%;"></div></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-head"><span>Python & AI Asoslari</span><strong>100%</strong></div>
+                <div class="skill-track"><div class="skill-fill s4" style="--sw: 100%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card cert-card">
+            <div class="holo-shine"></div>
+            <div class="cert-top">
+              <span class="cert-seal">🏅 TASDIQLANGAN SERTIFIKAT</span>
+              <span class="cert-id">#EN-2026-8941</span>
+            </div>
+            <h3>Python va Machine Learning Asoslari</h3>
+            <p>Jasurbek B. ushbu kursning barcha 50 ta darsini va amaliy imtihonni 100% natija bilan yakunladi.</p>
+            <div class="cert-footer">
+              <div>
+                <small>Berilgan sana</small>
+                <strong>28-Noyabr, 2026</strong>
+              </div>
+              <span class="verified-pill">✓ Verified</span>
+            </div>
+          </div>
+
+          <div class="bento-card leaderboard-card">
+            <div class="card-head-flex">
+              <h3>Haftaning eng faol o'quvchilari</h3>
+              <span class="trend-up">Top 4 Reyting</span>
+            </div>
+            <div class="students-grid">
+              <div class="student-card">
+                <span class="student-rank">#1</span>
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=400&fit=crop&q=80" alt="Sevara M." class="student-photo">
+                <h4>Sevara M.</h4>
+                <span class="student-track">UI/UX Dizayn • 96%</span>
+                <span class="student-xp">⚡ 2,840 XP</span>
+              </div>
+
+              <div class="student-card">
+                <span class="student-rank">#2</span>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="Jasurbek B." class="student-photo">
+                <h4>Jasurbek B.</h4>
+                <span class="student-track">Frontend Pro • 92%</span>
+                <span class="student-xp">⚡ 2,610 XP</span>
+              </div>
+
+              <div class="student-card">
+                <span class="student-rank">#3</span>
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80" alt="Mohira T." class="student-photo">
+                <h4>Mohira T.</h4>
+                <span class="student-track">Python & AI • 89%</span>
+                <span class="student-xp">⚡ 2,420 XP</span>
+              </div>
+
+              <div class="student-card">
+                <span class="student-rank">#4</span>
+                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop&q=80" alt="Dostonbek R." class="student-photo">
+                <h4>Dostonbek R.</h4>
+                <span class="student-track">Backend API • 85%</span>
+                <span class="student-xp">⚡ 2,190 XP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-text">Edu<span>Nova</span></span>
+        </a>
+        <p>O'zbekistondagi eng zamonaviy interaktiv onlayn ta'lim ekotizimi. Bilim — kelajagingiz kaliti.</p>
+      </div>
+      <div>
+        <h4>Platforma</h4>
+        <a href="#courses">Barcha kurslar</a>
+        <a href="#lessons">Demo darslar</a>
+        <a href="#instructors">Mentorlar</a>
+      </div>
+      <div>
+        <h4>Talabalar uchun</h4>
+        <a href="#progress">Shaxsiy kabinet</a>
+        <a href="#progress">Sertifikatlar</a>
+        <a href="#courses">Karyera markazi</a>
+      </div>
+      <div>
+        <h4>Bog'lanish</h4>
+        <a href="mailto:info@edunova.uz">info@edunova.uz</a>
+        <a href="#courses">Toshkent, IT Park</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 EduNova. Barcha huquqlar himoyalangan. 100% HTML5 & CSS3 da yaratilgan.</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop">
+    <label for="enroll-modal-toggle" class="modal-overlay-close"></label>
+    <div class="modal-box">
+      <label for="enroll-modal-toggle" class="modal-close-btn" title="Yopish">✕</label>
+      <span class="section-tag">TEZKOR RO'YXATDAN O'TISH</span>
+      <h3>Kursga yozilish</h3>
+      <p>Ma'lumotlaringizni qoldiring, o'quv menejerimiz sizga barcha darslarni ochib beradi.</p>
+      <form class="modal-form" action="#courses">
+        <div class="form-group">
+          <label>Ismingiz</label>
+          <input type="text" placeholder="Masalan: Jasurbek" required>
+        </div>
+        <div class="form-group">
+          <label>Telefon yoki Telegram</label>
+          <input type="text" placeholder="+998 90 123 45 67" required>
+        </div>
+        <div class="form-group">
+          <label>Tanlangan yo'nalish</label>
+          <select>
+            <option>Zamonaviy Frontend & CSS Arxitektura</option>
+            <option>Figma Pro: Dizayn Tizimlari</option>
+            <option>Python va Machine Learning Asoslari</option>
+            <option>Backend Muhandislik & API</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg shimmer-btn full-w">Arizani yuborish</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
